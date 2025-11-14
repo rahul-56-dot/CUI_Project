@@ -1,0 +1,4 @@
+446,Madhan,male,29-11-2004,madhan566@gmail.com,raju,65468941,ECE,Jangaon,485926827720
+456,RahulVarimadla,male,29-01-2003,rahulvarimadla566@gmail.com,Karunakar,9502996651,ECE,Jangaon,485926827720
+258,ram,male,25-2-2001,gdiviviy,gDUFAUY,4826361,ECE,uosgaygiu,9184894161
+xsaac,cdv,df,df,da,dv,s,vs,zavva,avsd
